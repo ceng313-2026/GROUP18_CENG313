@@ -1,6 +1,7 @@
 """Model definitions and cross-validation utilities for the CMI BFRB detection project."""
 
 import numpy as np
+from lightgbm import LGBMClassifier
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.impute import SimpleImputer
 from sklearn.model_selection import GroupKFold
@@ -16,6 +17,21 @@ def make_random_forest():
         RandomForestClassifier(n_estimators=300, n_jobs=-1, random_state=42),
     )
 
+
+
+def make_lightgbm():
+    """Gradient boosting model; LightGBM handles missing values natively, so no imputation is needed."""
+    return LGBMClassifier(
+        n_estimators=500,
+        learning_rate=0.05,
+        num_leaves=31,
+        subsample=0.8,
+        subsample_freq=1,
+        colsample_bytree=0.8,
+        random_state=42,
+        n_jobs=-1,
+        verbose=-1,
+    )
 
 def cross_validate(model_fn, X, y, groups, bfrb_gestures, n_splits=5):
     """Evaluate a model with subject-based GroupKFold.
