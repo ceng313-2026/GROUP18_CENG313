@@ -40,3 +40,15 @@ def summarize_tof(df):
         summary[f"tof_{i}_mean"] = values.replace(-1, np.nan).mean(axis=1)
         summary[f"tof_{i}_nodetect"] = (values == -1).sum(axis=1) / values.notna().sum(axis=1)
     return summary
+
+
+def extract_tail_features(df, feature_cols, tail_frac=0.4):
+    """Summary statistics of the last `tail_frac` of each sequence, which mostly covers the gesture phase.
+    Rows are assumed to be in time order within each sequence."""
+    position = df.groupby("sequence_id").cumcount()
+    length = df.groupby("sequence_id")["sequence_id"].transform("size")
+    tail = df[position >= length * (1 - tail_frac)]
+
+    features = extract_features(tail, feature_cols)
+    features.columns = [f"{col}_tail" for col in features.columns]
+    return features
