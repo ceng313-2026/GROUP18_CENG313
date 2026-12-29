@@ -107,7 +107,7 @@ The competition is closed, so both submissions are late submissions (scored, but
 
 | Date | Submitted by | Model | Private Score | Public Score |
 |------|--------------|-------|---------------|--------------|
-| 2026-11-13 | İrem Su Tepedelen | Random Forest, baseline features (Assignment 1) | 0.6931 | eklenecek |
+| 2026-11-13 | İrem Su Tepedelen | Random Forest, baseline features (Assignment 1) | 0.6931 | 0.6987 |
 | 2026-12-29 | Ezgi Nur Temür | **LightGBM, final features (Assignment 2)** | **0.7567** | **0.7559** |
 
 **Current score: 0.7567 (private), 0.7559 (public).** Screenshots are in `submissions/`.
