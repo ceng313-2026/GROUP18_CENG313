@@ -128,7 +128,7 @@ the test performance.
    - `KAGGLE_USERNAME`: the `username` value from `kaggle.json`
    - `KAGGLE_KEY`: the `key` value from `kaggle.json`
 5. Run all cells (**Runtime → Run all**). The first cells download the data into `data/` and clone
-   this repository to import the code in `src/`. The Assignment 2 notebook takes about 20–30 minutes,
+   this repository to import the code in `src/`. The Assignment 2 notebook takes about 2 hours,
    mostly for the ablation study.
 
 The required packages are listed in `requirements.txt`. They are preinstalled in Colab; to run
