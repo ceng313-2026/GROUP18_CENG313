@@ -170,8 +170,9 @@ GROUP18_CENG313/
 | 2026-11-11 | Ezgi Nur Temür | README with project details and instructions |
 | 2026-11-13 | İrem Su Tepedelen | `src/__init__.py`, `requirements.txt`, `submissions/` folder; rewritten introduction, data types, basic statistics and duplicate checks, preprocessing details, conclusion and next steps; notebook run with final outputs |
 | 2026-11-13 | Ezgi Nur Temür | Notebook fixes (data download, conclusion), Kaggle submission section, README update |
-| 2026-11-13 | İrem Su Tepedelen | Kaggle late submission of the baseline (private score 0.6931) |
+| 2026-11-13 | İrem Su Tepedelen | Kaggle late submission of the baseline (private score 0.6931, public score 0.6987) |
 | 2026-12-23 | Ezgi Nur Temür | Assignment 2 notebook setup, LightGBM model (`src/models.py`), comparison with the random forest on baseline features, `requirements.txt` fix |
 | 2026-12-24 | Ezgi Nur Temür | IMU-only LightGBM, test column check, gesture phase analysis, tail features (`src/data.py`) |
 | 2026-12-24 | İrem Su Tepedelen | Motion and rhythm features (`src/data.py`), ablation study, error analysis, final models |
-| 2026-12-29 | Ezgi Nur Temür | Kaggle late submission of the final models (private score 0.7567), introduction, Kaggle submission and conclusion sections, README update |on section, README update |
+| 2026-12-29 | Ezgi Nur Temür | Kaggle late submission of the final models (private score 0.7567, public score 0.7559), introduction, Kaggle submission and conclusion sections, README update for Assignment 2 |
+| 2026-12-30 | İrem Su Tepedelen | Assignment 1 public score and submission screenshot, notebook runtime correction in README |
